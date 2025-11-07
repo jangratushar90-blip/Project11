@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Semantic Web Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f7fb;
+      color: #3e3e3e;
+    }
+
+    .header {
+      background: linear-gradient(to right, #3f51b5, #2196f3);
+      color: white;
+      text-align: center;
+      padding: 30px 0;
+     border-radius:10px
+    }
+
+     h1 {
+      font-size: 50px;
+      margin-bottom: 5px;
+    }
+
+     p {
+      font-size: 18px;
+      opacity: 10.8;
+    }
+
+    .menu {
+      background: rgb(238, 18, 18);
+      text-align: center;
+      border-bottom: 1px solid #d1d0d0;
+      padding: 10px 0;
+      border-radius: 10px;
+    }
+
+     a {
+      color: black;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+     a:hover {
+      color: #2196f3;
+    }
+
+    .content {
+      padding: 30px;
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: #fff;
+    }
+
+    .content h2 {
+      color: black;
+      margin-bottom: 10px;
+    }
+
+    .content p {
+      margin-bottom: 15px;
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    ul li a {
+      color: #1a73e8;
+      text-decoration: none;
+    }
+
+    ul li a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 14px;
+    }
+  </style>
+  
+</head>
+<body>
+
+  <div class="header">
+    <h1> My name is tushar </h1>
+  </div>
+
+  <div class="menu">
+    <a href="./index.html">Home</a>
+    <a href="">About</a>
+    <a href="./services.html">Services</a>
+    <a href="">Contact</a>
+  </div>
+
+  <div class="content">
+    <h2>Navigation</h2>
+    <p>This section provides quick links and important navigation options throughout the website.</p>
+
+    <ul>
+      <li><a href="">Home Page</a></li><br>
+      <li><a href="">Our Team</a></li><br>
+      <li><a href="">Projects</a></li><br>
+      <li><a href="">Support</a></li><br>
+    </ul>
+<br>
+    <h2>About Us</h2>
+    <p>We are a team of web developers passionate about creating clean, accessible, and semantic web experiences.<br> Our goal is to make the web simpler and more user-friendly for everyone.</p>
+    <button class="btn">Click Me</button>
+  </div>
+
+
+  <div class="footer">
+    © 2025 My Website | All Rights Reserved
+  </div>
+
+  <script>
+   const btn = document.getElementsByClassName("btn")[0]
+    btn.addEventListener("click",function(){
+      console.log("chintapak damdam ")
+    })
+    </script>
+
+</body>
+</html>
